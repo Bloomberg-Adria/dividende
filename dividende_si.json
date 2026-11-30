@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29T14:37",
+  "updated_at": "2026-11-30T17:24",
   "composition": [
     {
       "ticker": "CICG",
       "company": "Cinkarna Celje",
       "weight": "1,56%",
-      "price": "27,10",
+      "price": "27,00",
       "change": "0,00%"
     },
     {
@@ -18,7 +18,7 @@
     {
       "ticker": "KRKG",
       "company": "Krka",
-      "weight": "31,14%",
+      "weight": "31,25%",
       "price": "250,00",
       "change": "0,00%"
     },
@@ -26,56 +26,56 @@
       "ticker": "LKPG",
       "company": "Luka Koper",
       "weight": "7,49%",
-      "price": "108,50",
+      "price": "108,00",
       "change": "0,00%"
     },
     {
       "ticker": "NLBR",
       "company": "Nlb",
-      "weight": "20,44%",
-      "price": "208,00",
+      "weight": "20,61%",
+      "price": "209,00",
       "change": "0,00%"
     },
     {
       "ticker": "PETG",
       "company": "Petrol",
       "weight": "14,93%",
-      "price": "53,00",
+      "price": "52,80",
       "change": "0,00%"
     },
     {
       "ticker": "POSR",
       "company": "Pozavarovalnica Sava",
-      "weight": "7,13%",
-      "price": "77,80",
+      "weight": "7,05%",
+      "price": "76,60",
       "change": "0,00%"
     },
     {
       "ticker": "SALR",
       "company": "Salus",
-      "weight": "6,05%",
-      "price": "63,00",
+      "weight": "5,78%",
+      "price": "60,00",
       "change": "0,00%"
     },
     {
       "ticker": "TLSG",
       "company": "Telekom Slovenije",
-      "weight": "3,59%",
-      "price": "141,00",
+      "weight": "3,63%",
+      "price": "142,00",
       "change": "0,00%"
     },
     {
       "ticker": "VZZR",
       "company": "Vzajemna",
-      "weight": "0,35%",
-      "price": "1,31",
+      "weight": "0,33%",
+      "price": "1,24",
       "change": "0,00%"
     },
     {
       "ticker": "ZVTG",
       "company": "Zavarovalnica Triglav",
-      "weight": "7,05%",
-      "price": "68,20",
+      "weight": "7,09%",
+      "price": "68,40",
       "change": "0,00%"
     }
   ],
