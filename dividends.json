@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-11-30T19:09",
+  "updated_at": "2026-12-02T01:59",
   "composition": [
     {
       "ticker": "ADPL",
       "company": "AD Plastik",
-      "weight": "1,05%",
-      "price": "21,00",
-      "change": "-0,94%"
+      "weight": "1,07%",
+      "price": "21,20",
+      "change": "+0,95%"
     },
     {
       "ticker": "ADRS2",
       "company": "Adris grupa (pref.)",
-      "weight": "12,56%",
-      "price": "108,50",
-      "change": "+0,46%"
+      "weight": "12,53%",
+      "price": "108,00",
+      "change": "-0,46%"
     },
     {
       "ticker": "ATGR",
       "company": "Atlantic Grupa",
-      "weight": "5,63%",
-      "price": "55,00",
-      "change": "0,00%"
+      "weight": "5,59%",
+      "price": "54,50",
+      "change": "-0,91%"
     },
     {
       "ticker": "HPB",
       "company": "Hrvatska poštanska banka",
-      "weight": "3,69%",
-      "price": "356,00",
-      "change": "0,00%"
+      "weight": "3,66%",
+      "price": "352,00",
+      "change": "-1,12%"
     },
     {
       "ticker": "HT",
       "company": "Hrvatski Telekom",
-      "weight": "17,79%",
-      "price": "38,50",
-      "change": "0,00%"
+      "weight": "17,86%",
+      "price": "38,60",
+      "change": "+0,26%"
     },
     {
       "ticker": "KODT",
       "company": "Končar – Distributivni i specijalni transformatori",
-      "weight": "11,41%",
-      "price": "4.920,00",
-      "change": "+0,41%"
+      "weight": "11,46%",
+      "price": "4.930,00",
+      "change": "+0,20%"
     },
     {
       "ticker": "KOEI",
       "company": "Končar",
-      "weight": "21,14%",
-      "price": "1.156,00",
-      "change": "-1,70%"
+      "weight": "21,00%",
+      "price": "1.146,00",
+      "change": "-0,87%"
     },
     {
       "ticker": "PODR",
       "company": "Podravka",
-      "weight": "14,72%",
-      "price": "142,50",
-      "change": "-1,04%"
+      "weight": "14,80%",
+      "price": "143,00",
+      "change": "+0,35%"
     },
     {
       "ticker": "RIVP",
       "company": "Valamar Riviera",
-      "weight": "9,68%",
-      "price": "8,18",
-      "change": "-0,97%"
+      "weight": "9,72%",
+      "price": "8,20",
+      "change": "+0,24%"
     },
     {
       "ticker": "ZITO",
