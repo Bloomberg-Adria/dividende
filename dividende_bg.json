@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-01T23:41",
+  "updated_at": "2026-12-03T04:51",
   "composition": [
     {
       "ticker": "AERO",
       "company": "Aerodrom Nikola Tesla",
       "weight": "20,00%",
-      "price": "2.025",
-      "change": "0,00%"
+      "price": "2.020",
+      "change": "-0,25%"
     },
     {
       "ticker": "DNOS",
       "company": "Dunav osiguranje",
       "weight": "20,00%",
-      "price": "1.791",
-      "change": "-0,44%"
+      "price": "1.790",
+      "change": "-0,06%"
     },
     {
       "ticker": "NIIS",
@@ -34,7 +34,7 @@
       "company": "Metalac",
       "weight": "10,93%",
       "price": "2.047",
-      "change": "+1,39%"
+      "change": "0,00%"
     },
     {
       "ticker": "IMPL",
@@ -62,7 +62,7 @@
       "company": "Energoprojekt holding",
       "weight": "2,03%",
       "price": null,
-      "change": "+0,61%"
+      "change": "-0,83%"
     }
   ],
   "dividends": [
