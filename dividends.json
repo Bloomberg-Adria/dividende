@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:15",
+  "updated_at": "2026-12-05T16:06",
   "composition": [
     {
       "ticker": "ADPL",
@@ -11,7 +11,7 @@
     {
       "ticker": "ADRS2",
       "company": "Adris grupa (pref.)",
-      "weight": "12,60%",
+      "weight": "12,59%",
       "price": "110,00",
       "change": "+1,38%"
     },
@@ -39,16 +39,16 @@
     {
       "ticker": "KODT",
       "company": "Končar – Distributivni i specijalni transformatori",
-      "weight": "11,31%",
-      "price": "4.930,00",
-      "change": "+0,61%"
+      "weight": "11,33%",
+      "price": "4.940,00",
+      "change": "+0,82%"
     },
     {
       "ticker": "KOEI",
       "company": "Končar",
-      "weight": "21,45%",
-      "price": "1.186,00",
-      "change": "+1,37%"
+      "weight": "21,34%",
+      "price": "1.180,00",
+      "change": "+0,85%"
     },
     {
       "ticker": "PODR",
@@ -60,9 +60,9 @@
     {
       "ticker": "RIVP",
       "company": "Valamar Riviera",
-      "weight": "9,69%",
-      "price": "8,28",
-      "change": "-1,19%"
+      "weight": "9,80%",
+      "price": "8,38",
+      "change": "0,00%"
     },
     {
       "ticker": "ZITO",
