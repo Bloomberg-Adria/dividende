@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-06T16:06",
+  "updated_at": "2026-12-07T19:15",
   "composition": [
     {
       "ticker": "ADPL",
       "company": "AD Plastik",
-      "weight": "1,06%",
-      "price": "21,30",
-      "change": "+0,47%"
+      "weight": "1,05%",
+      "price": "21,20",
+      "change": "-0,47%"
     },
     {
       "ticker": "ADRS2",
       "company": "Adris grupa (pref.)",
-      "weight": "12,59%",
-      "price": "110,00",
-      "change": "+1,38%"
+      "weight": "12,69%",
+      "price": "111,00",
+      "change": "+0,91%"
     },
     {
       "ticker": "ATGR",
       "company": "Atlantic Grupa",
-      "weight": "5,57%",
-      "price": "55,00",
-      "change": "0,00%"
+      "weight": "5,51%",
+      "price": "54,50",
+      "change": "-0,91%"
     },
     {
       "ticker": "HPB",
       "company": "Hrvatska poštanska banka",
-      "weight": "3,61%",
-      "price": "352,00",
-      "change": "-0,56%"
+      "weight": "3,58%",
+      "price": "350,00",
+      "change": "-0,57%"
     },
     {
       "ticker": "HT",
       "company": "Hrvatski Telekom",
-      "weight": "17,68%",
-      "price": "38,70",
-      "change": "0,00%"
+      "weight": "17,56%",
+      "price": "38,50",
+      "change": "-0,52%"
     },
     {
       "ticker": "KODT",
       "company": "Končar – Distributivni i specijalni transformatori",
-      "weight": "11,33%",
-      "price": "4.940,00",
-      "change": "+0,82%"
+      "weight": "11,34%",
+      "price": "4.950,00",
+      "change": "+0,20%"
     },
     {
       "ticker": "KOEI",
       "company": "Končar",
-      "weight": "21,34%",
-      "price": "1.180,00",
+      "weight": "21,48%",
+      "price": "1.190,00",
       "change": "+0,85%"
     },
     {
       "ticker": "PODR",
       "company": "Podravka",
-      "weight": "14,71%",
+      "weight": "14,68%",
       "price": "144,00",
       "change": "0,00%"
     },
     {
       "ticker": "RIVP",
       "company": "Valamar Riviera",
-      "weight": "9,80%",
+      "weight": "9,79%",
       "price": "8,38",
       "change": "0,00%"
     },
@@ -69,7 +69,7 @@
       "company": "Žito",
       "weight": "2,32%",
       "price": "17,90",
-      "change": "+1,13%"
+      "change": "0,00%"
     }
   ],
   "dividends": [
