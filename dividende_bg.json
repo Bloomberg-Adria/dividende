@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:57",
+  "updated_at": "2026-12-14T22:15",
   "composition": [
     {
       "ticker": "AERO",
@@ -12,8 +12,8 @@
       "ticker": "DNOS",
       "company": "Dunav osiguranje",
       "weight": "20,00%",
-      "price": "1.650",
-      "change": "0,00%"
+      "price": "1.666",
+      "change": "+0,97%"
     },
     {
       "ticker": "NIIS",
@@ -33,8 +33,8 @@
       "ticker": "MTLC",
       "company": "Metalac",
       "weight": "10,93%",
-      "price": "2.008",
-      "change": "-2,05%"
+      "price": "2.019",
+      "change": "+0,55%"
     },
     {
       "ticker": "IMPL",
@@ -54,15 +54,15 @@
       "ticker": "FINT",
       "company": "Fintel energija",
       "weight": "2,99%",
-      "price": "639",
-      "change": "0,00%"
+      "price": "630",
+      "change": "-1,41%"
     },
     {
       "ticker": "ENHL",
       "company": "Energoprojekt holding",
       "weight": "2,03%",
       "price": null,
-      "change": "-2,75%"
+      "change": "+2,56%"
     }
   ],
   "dividends": [
