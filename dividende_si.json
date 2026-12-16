@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14T23:16",
+  "updated_at": "2026-12-16T01:33",
   "composition": [
     {
       "ticker": "CICG",
       "company": "Cinkarna Celje",
-      "weight": "1,53%",
-      "price": "26,50",
+      "weight": "1,48%",
+      "price": "25,70",
       "change": "0,00%"
     },
     {
@@ -18,36 +18,36 @@
     {
       "ticker": "KRKG",
       "company": "Krka",
-      "weight": "30,88%",
-      "price": "248,00",
+      "weight": "31,04%",
+      "price": "249,50",
       "change": "0,00%"
     },
     {
       "ticker": "LKPG",
       "company": "Luka Koper",
-      "weight": "7,39%",
-      "price": "107,00",
+      "weight": "7,42%",
+      "price": "107,50",
       "change": "0,00%"
     },
     {
       "ticker": "NLBR",
       "company": "Nlb",
-      "weight": "20,24%",
-      "price": "206,00",
+      "weight": "19,83%",
+      "price": "202,00",
       "change": "0,00%"
     },
     {
       "ticker": "PETG",
       "company": "Petrol",
-      "weight": "15,77%",
-      "price": "56,00",
+      "weight": "16,04%",
+      "price": "57,00",
       "change": "0,00%"
     },
     {
       "ticker": "POSR",
       "company": "Pozavarovalnica Sava",
-      "weight": "7,11%",
-      "price": "77,60",
+      "weight": "7,09%",
+      "price": "77,40",
       "change": "0,00%"
     },
     {
@@ -60,22 +60,22 @@
     {
       "ticker": "TLSG",
       "company": "Telekom Slovenije",
-      "weight": "3,56%",
-      "price": "140,00",
+      "weight": "3,59%",
+      "price": "141,00",
       "change": "0,00%"
     },
     {
       "ticker": "VZZR",
       "company": "Vzajemna",
       "weight": "0,33%",
-      "price": "1,25",
+      "price": "1,24",
       "change": "0,00%"
     },
     {
       "ticker": "ZVTG",
       "company": "Zavarovalnica Triglav",
-      "weight": "7,15%",
-      "price": "69,20",
+      "weight": "7,16%",
+      "price": "69,40",
       "change": "0,00%"
     }
   ],
