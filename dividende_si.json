@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T16:19",
+  "updated_at": "2026-12-17T11:57",
   "composition": [
     {
       "ticker": "CICG",
       "company": "Cinkarna Celje",
-      "weight": "1,48%",
-      "price": "25,60",
+      "weight": "1,49%",
+      "price": "26,10",
       "change": "0,00%"
     },
     {
@@ -18,64 +18,64 @@
     {
       "ticker": "KRKG",
       "company": "Krka",
-      "weight": "31,14%",
-      "price": "249,50",
+      "weight": "30,89%",
+      "price": "251,00",
       "change": "0,00%"
     },
     {
       "ticker": "LKPG",
       "company": "Luka Koper",
       "weight": "7,51%",
-      "price": "108,50",
+      "price": "110,00",
       "change": "0,00%"
     },
     {
       "ticker": "NLBR",
       "company": "Nlb",
-      "weight": "19,69%",
-      "price": "200,00",
+      "weight": "20,00%",
+      "price": "206,00",
       "change": "0,00%"
     },
     {
       "ticker": "PETG",
       "company": "Petrol",
-      "weight": "16,15%",
-      "price": "57,20",
+      "weight": "16,09%",
+      "price": "57,80",
       "change": "0,00%"
     },
     {
       "ticker": "POSR",
       "company": "Pozavarovalnica Sava",
-      "weight": "7,04%",
-      "price": "76,60",
+      "weight": "7,05%",
+      "price": "77,80",
       "change": "0,00%"
     },
     {
       "ticker": "SALR",
       "company": "Salus",
-      "weight": "5,73%",
-      "price": "59,50",
+      "weight": "5,74%",
+      "price": "60,50",
       "change": "0,00%"
     },
     {
       "ticker": "TLSG",
       "company": "Telekom Slovenije",
       "weight": "3,55%",
-      "price": "139,00",
+      "price": "141,00",
       "change": "0,00%"
     },
     {
       "ticker": "VZZR",
       "company": "Vzajemna",
-      "weight": "0,33%",
-      "price": "1,23",
+      "weight": "0,32%",
+      "price": "1,22",
       "change": "0,00%"
     },
     {
       "ticker": "ZVTG",
       "company": "Zavarovalnica Triglav",
-      "weight": "7,14%",
-      "price": "69,00",
+      "weight": "7,13%",
+      "price": "69,80",
       "change": "0,00%"
     }
   ],
