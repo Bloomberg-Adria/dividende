@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:38",
+  "updated_at": "2026-12-18T11:09",
   "composition": [
     {
       "ticker": "AERO",
@@ -13,7 +13,7 @@
       "company": "Dunav osiguranje",
       "weight": "20,00%",
       "price": "1.679",
-      "change": "+1,02%"
+      "change": "0,00%"
     },
     {
       "ticker": "NIIS",
@@ -33,7 +33,7 @@
       "ticker": "MTLC",
       "company": "Metalac",
       "weight": "10,93%",
-      "price": "2.010",
+      "price": "2.001",
       "change": "-0,45%"
     },
     {
@@ -62,7 +62,7 @@
       "company": "Energoprojekt holding",
       "weight": "2,03%",
       "price": null,
-      "change": "0,00%"
+      "change": "-13,10%"
     }
   ],
   "dividends": [
