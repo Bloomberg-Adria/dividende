@@ -1,81 +1,81 @@
 {
-  "updated_at": "2026-12-20T11:07",
+  "updated_at": "2026-12-21T13:30",
   "composition": [
     {
       "ticker": "CICG",
       "company": "Cinkarna Celje",
       "weight": "1,48%",
-      "price": "25,60",
+      "price": "26,40",
       "change": "0,00%"
     },
     {
       "ticker": "EQNX",
       "company": "Equinox",
-      "weight": "0,25%",
-      "price": "64,00",
+      "weight": "0,26%",
+      "price": "67,50",
       "change": "0,00%"
     },
     {
       "ticker": "KRKG",
       "company": "Krka",
-      "weight": "31,23%",
+      "weight": "29,64%",
       "price": "250,00",
       "change": "0,00%"
     },
     {
       "ticker": "LKPG",
       "company": "Luka Koper",
-      "weight": "7,38%",
-      "price": "106,50",
+      "weight": "7,40%",
+      "price": "110,00",
       "change": "0,00%"
     },
     {
       "ticker": "NLBR",
       "company": "Nlb",
-      "weight": "19,71%",
-      "price": "200,00",
+      "weight": "19,55%",
+      "price": "202,00",
       "change": "0,00%"
     },
     {
       "ticker": "PETG",
       "company": "Petrol",
-      "weight": "16,39%",
+      "weight": "18,66%",
       "price": "58,00",
       "change": "0,00%"
     },
     {
       "ticker": "POSR",
       "company": "Pozavarovalnica Sava",
-      "weight": "7,04%",
-      "price": "76,60",
+      "weight": "6,94%",
+      "price": "77,80",
       "change": "0,00%"
     },
     {
       "ticker": "SALR",
       "company": "Salus",
-      "weight": "5,49%",
-      "price": "57,00",
+      "weight": "5,42%",
+      "price": "58,00",
       "change": "0,00%"
     },
     {
       "ticker": "TLSG",
       "company": "Telekom Slovenije",
       "weight": "3,45%",
-      "price": "135,00",
+      "price": "139,00",
       "change": "0,00%"
     },
     {
       "ticker": "VZZR",
       "company": "Vzajemna",
-      "weight": "0,32%",
+      "weight": "0,33%",
       "price": "1,21",
       "change": "0,00%"
     },
     {
       "ticker": "ZVTG",
       "company": "Zavarovalnica Triglav",
-      "weight": "7,23%",
-      "price": "69,80",
+      "weight": "6,86%",
+      "price": "70,20",
       "change": "0,00%"
     }
   ],
