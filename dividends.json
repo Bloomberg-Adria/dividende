@@ -1,81 +1,10 @@
 {
-  "updated_at": "2026-12-25T14:00",
-  "composition": [
-    {
-      "ticker": "ADPL",
-      "company": "AD Plastik",
-      "weight": "0,99%",
-      "price": "19,50",
-      "change": "0,00%"
-    },
-    {
-      "ticker": "ADRS2",
-      "company": "Adris grupa (pref.)",
-      "weight": "12,39%",
-      "price": "106,00",
-      "change": "-2,75%"
-    },
-    {
-      "ticker": "ATGR",
-      "company": "Atlantic Grupa",
-      "weight": "5,63%",
-      "price": "54,50",
-      "change": "-0,91%"
-    },
-    {
-      "ticker": "HPB",
-      "company": "Hrvatska poštanska banka",
-      "weight": "3,77%",
-      "price": "360,00",
-      "change": "-"
-    },
-    {
-      "ticker": "HT",
-      "company": "Hrvatski Telekom",
-      "weight": "18,95%",
-      "price": "39,20",
-      "change": "-1,51%"
-    },
-    {
-      "ticker": "KODT",
-      "company": "Končar – Distributivni i specijalni transformatori",
-      "weight": "11,50%",
-      "price": "4.910,00",
-      "change": "+0,61%"
-    },
-    {
-      "ticker": "KOEI",
-      "company": "Končar",
-      "weight": "18,49%",
-      "price": "1.146,00",
-      "change": "-0,17%"
-    },
-    {
-      "ticker": "PODR",
-      "company": "Podravka",
-      "weight": "15,85%",
-      "price": "152,00",
-      "change": "+0,66%"
-    },
-    {
-      "ticker": "RIVP",
-      "company": "Valamar Riviera",
-      "weight": "10,05%",
-      "price": "8,42",
-      "change": "+0,48%"
-    },
-    {
-      "ticker": "ZITO",
-      "company": "Žito",
-      "weight": "2,38%",
-      "price": "18,00",
-      "change": "+0,56%"
-    }
-  ],
+  "updated_at": "2026-12-26T13:22",
+  "composition": [],
   "dividends": [
     {
       "company": "AD Plastik",
-      "ticker": "ADPL",
+      "ticker": null,
       "gross": 0.8,
       "currency": "EUR",
       "status": "paid",
@@ -86,7 +15,7 @@
     },
     {
       "company": "Adris grupa (pref.)",
-      "ticker": "ADRS2",
+      "ticker": null,
       "gross": 3.12,
       "currency": "EUR",
       "status": "paid",
@@ -97,7 +26,7 @@
     },
     {
       "company": "Atlantic Grupa",
-      "ticker": "ATGR",
+      "ticker": null,
       "gross": 1.75,
       "currency": "EUR",
       "status": "paid",
@@ -108,7 +37,7 @@
     },
     {
       "company": "Hrvatska poštanska banka",
-      "ticker": "HPB",
+      "ticker": null,
       "gross": 17.54,
       "currency": "EUR",
       "status": "ex",
@@ -119,7 +48,7 @@
     },
     {
       "company": "Hrvatska poštanska banka",
-      "ticker": "HPB",
+      "ticker": null,
       "gross": 21.83,
       "currency": "EUR",
       "status": "paid",
@@ -130,7 +59,7 @@
     },
     {
       "company": "Hrvatski Telekom",
-      "ticker": "HT",
+      "ticker": null,
       "gross": 1.69,
       "currency": "EUR",
       "status": "paid",
@@ -141,7 +70,7 @@
     },
     {
       "company": "Končar – Distributivni i specijalni transformatori",
-      "ticker": "KODT",
+      "ticker": null,
       "gross": 94.7,
       "currency": "EUR",
       "status": "paid",
@@ -152,7 +81,7 @@
     },
     {
       "company": "Končar",
-      "ticker": "KOEI",
+      "ticker": null,
       "gross": 4.0,
       "currency": "EUR",
       "status": "paid",
@@ -163,7 +92,7 @@
     },
     {
       "company": "Podravka",
-      "ticker": "PODR",
+      "ticker": null,
       "gross": 3.2,
       "currency": "EUR",
       "status": "paid",
@@ -174,7 +103,7 @@
     },
     {
       "company": "Valamar Riviera",
-      "ticker": "RIVP",
+      "ticker": null,
       "gross": 0.27,
       "currency": "EUR",
       "status": "paid",
@@ -185,7 +114,7 @@
     },
     {
       "company": "Žito",
-      "ticker": "ZITO",
+      "ticker": null,
       "gross": 0.61,
       "currency": "EUR",
       "status": "paid",
