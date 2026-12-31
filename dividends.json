@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:37",
+  "updated_at": "2026-12-31T14:52",
   "composition": [],
   "dividends": [
     {
@@ -45,17 +45,6 @@
       "record_date": "2026-07-30",
       "payment_date": "2027-01-28",
       "source_url": "https://eho.zse.hr/obavijesti-izdavatelja/view/67878"
-    },
-    {
-      "company": "Hrvatska poštanska banka",
-      "ticker": null,
-      "gross": 21.83,
-      "currency": "EUR",
-      "status": "paid",
-      "ex_date": "2026-01-05",
-      "record_date": "2026-01-07",
-      "payment_date": "2026-01-08",
-      "source_url": "https://eho.zse.hr/obavijesti-izdavatelja/view/64566"
     },
     {
       "company": "Hrvatski Telekom",
